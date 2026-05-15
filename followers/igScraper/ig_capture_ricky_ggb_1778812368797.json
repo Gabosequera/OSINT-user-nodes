@@ -1,0 +1,1552 @@
+{
+  "exported_at": "2026-05-15T02:32:48.796Z",
+  "perfiles": {
+    "jdgrateroly": {
+      "username": "jdgrateroly",
+      "followers": 507,
+      "following": 580,
+      "posts": 7,
+      "full_name": "Jd Gv",
+      "source_meta": {
+        "followers": 507,
+        "following": 626,
+        "posts": 7
+      },
+      "source_dom": {
+        "followers": 507,
+        "following": 580,
+        "posts": null,
+        "_methods": {
+          "followers": "text-anchor+title",
+          "following": "text-anchor+title",
+          "posts": null
+        }
+      },
+      "captured_at": "2026-05-15T01:50:07.606Z"
+    },
+    "ricky_ggb": {
+      "username": "ricky_ggb",
+      "followers": 188,
+      "following": 212,
+      "full_name": null,
+      "source_meta": null,
+      "source_dom": {
+        "followers": 188,
+        "following": 212,
+        "posts": null,
+        "_methods": {
+          "followers": "text-anchor+title",
+          "following": "text-anchor+title",
+          "posts": null
+        }
+      },
+      "captured_at": "2026-05-15T02:32:05.644Z"
+    }
+  },
+  "capturados": [
+    {
+      "id": "44017821922",
+      "username": "avin_hm23",
+      "full_name": "",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "40994534127",
+      "username": "nevaeh.isaacs_",
+      "full_name": "☠︎︎ 𝔏𝔶𝔫 ☠︎︎",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "52169622257",
+      "username": "brythany_24",
+      "full_name": "Brytt",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "65280714963",
+      "username": "abdallametwally_",
+      "full_name": "Abdalla",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "80192006480",
+      "username": "doa.htxky.777",
+      "full_name": "Doa_20.txs",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "41845397941",
+      "username": "first_degree_jiujitsu",
+      "full_name": "First Degree Jiu-Jitsu & Functional Training",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "49575061833",
+      "username": "_luvv_sofia_",
+      "full_name": "Sofia",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "69961744960",
+      "username": "mads.clausenn",
+      "full_name": "maddy clausen",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "70253314777",
+      "username": "aarini92509",
+      "full_name": "Aarini Patel",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "65165327050",
+      "username": "imnotyouxi",
+      "full_name": "𝓨𝓸𝓾𝔁𝓲 💋",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "76609840288",
+      "username": "myamoo8lovesdogsspam2.0",
+      "full_name": "James Madison",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "26590249616",
+      "username": "andreagalaratti",
+      "full_name": "andrea galaratti",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "45149849693",
+      "username": "savannah88788",
+      "full_name": "savannah😉🩵",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "38286883292",
+      "username": "austi_nfry",
+      "full_name": "Austin",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "51163104677",
+      "username": "wrldstr15",
+      "full_name": "𝒿𝒶𝓇𝒾",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "16945295722",
+      "username": "korchomna_anastasiia",
+      "full_name": "🌊💞",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "38133630950",
+      "username": "evie.sings_",
+      "full_name": "Genevieve",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "38968703230",
+      "username": "twxs.kevin_",
+      "full_name": "",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "73750635141",
+      "username": "urtivsthworld",
+      "full_name": "Urti",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "44944226118",
+      "username": "the_traveller_kr",
+      "full_name": "Kenny Rogers",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "51151279241",
+      "username": "sandddddia",
+      "full_name": "s",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "57961360730",
+      "username": "privsnrv",
+      "full_name": "Nazareth",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "68898683442",
+      "username": "glorian.09",
+      "full_name": "Gloria",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "51714803072",
+      "username": "yofavbori",
+      "full_name": "jarielis",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "64002277333",
+      "username": "ariii__spamm.06",
+      "full_name": "ari💓",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "51023025895",
+      "username": "vaall_1602",
+      "full_name": "𝒜𝓇𝒾𝒶𝓃𝓃𝒶 🐆.",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "78199928726",
+      "username": "yk_dieg05",
+      "full_name": "Yk_dieg0",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "73339164190",
+      "username": "stiven12967",
+      "full_name": "HS GH",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "61060648365",
+      "username": "samanthagrace_33",
+      "full_name": "Samantha Peterson",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "39216449299",
+      "username": "caleb.millier707",
+      "full_name": "Caleb",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "61246484016",
+      "username": "izabella_michele",
+      "full_name": "izabella🐞",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "78200082454",
+      "username": "dudkrad1",
+      "full_name": "Konrad",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "29542624654",
+      "username": "s.nazarethh",
+      "full_name": "Sofia",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "44583791395",
+      "username": "all1s0n.c3bada",
+      "full_name": "Allison Cebada",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "75977877064",
+      "username": "1._dayy_x",
+      "full_name": "",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "48038638523",
+      "username": "paulett.moran",
+      "full_name": "Paulett Moran",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "49452347429",
+      "username": "nicole.sonilla",
+      "full_name": "Nicole",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "42628867328",
+      "username": "samu_131458",
+      "full_name": "Samuel Da Silva",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "49371612907",
+      "username": "jerem7__",
+      "full_name": "𝐽7̶",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "52511046261",
+      "username": "jesusda1307",
+      "full_name": "Jesus Tresierra",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "79633967649",
+      "username": "mx.privd",
+      "full_name": "…",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "77570998815",
+      "username": "_selenna01",
+      "full_name": "Selenna",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "65446914388",
+      "username": "allisonnspamm_",
+      "full_name": "allison🪩🪩",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "53940828528",
+      "username": "chinodfp",
+      "full_name": "chinodfp",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "45729699678",
+      "username": "kingplett",
+      "full_name": "Paulett Moran",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "70814613307",
+      "username": "caaamii.martinez_",
+      "full_name": "𝒞𝒶𝓂𝒾𝓁𝒶🖤",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "2283575121",
+      "username": "guadaart_",
+      "full_name": "guadita!",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "73810255321",
+      "username": "lud_banera",
+      "full_name": "𝓛𝓾𝓭𝓶𝓲𝓵𝓪",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "59094399098",
+      "username": "sudhir_yadav00012",
+      "full_name": "",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "75027182523",
+      "username": "cloverr7_",
+      "full_name": "•.*~clover~*.•",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "60148239766",
+      "username": "belladabomb_",
+      "full_name": "Isabella",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "54927807576",
+      "username": "josealbertoquintero08",
+      "full_name": "Jose Alberto Quintero Nieto",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "64761831361",
+      "username": "mia6745mis",
+      "full_name": "Mía Sandoval",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "1240438618",
+      "username": "jared_sita",
+      "full_name": "Jared Valentina",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "79978702160",
+      "username": "funa_ton",
+      "full_name": "",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "68021338715",
+      "username": "isaa.4_ww",
+      "full_name": "😟",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "32975584004",
+      "username": "rxselinn",
+      "full_name": "rosi ♡︎",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "72994701494",
+      "username": "an_anonymousshawarma",
+      "full_name": "AnAanonymousShawarma",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "69335255322",
+      "username": "jarrcamis",
+      "full_name": "Constelación",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "78664277893",
+      "username": "elmito_lynd",
+      "full_name": "el mito",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "5915671411",
+      "username": "samuel.giraldo44",
+      "full_name": "Samuel Giraldo",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "74031678545",
+      "username": "lynmon27",
+      "full_name": "lynette",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "4158810735",
+      "username": "ysanovimarin",
+      "full_name": "𝑌𝑠𝑎🦒",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "50357959022",
+      "username": "ibrahim.jarkas",
+      "full_name": "Ibrahim Jarkas",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "59874745300",
+      "username": "madepb_2008",
+      "full_name": "Madeleine Bastidas",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "77673054424",
+      "username": "spam_dayanara7",
+      "full_name": "Dayanara",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "73330871462",
+      "username": "abdiel_hernandez14",
+      "full_name": "Abdiel",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "51342491927",
+      "username": "renzo2a4",
+      "full_name": "renzo",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "20219454506",
+      "username": "sextoteletubbies",
+      "full_name": "Diego Yalico",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "77644758204",
+      "username": "isaa.ck220",
+      "full_name": "Isaaccc",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "12126105051",
+      "username": "nevaehxlyn_",
+      "full_name": "nevaeh isaacs",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "12407255377",
+      "username": "moy.kitsu",
+      "full_name": "Moi",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "57297937578",
+      "username": "judiiii_ao",
+      "full_name": "Judith27ao",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "66658815604",
+      "username": "yusimisleydis_67",
+      "full_name": "",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "77768923033",
+      "username": "ibr.ahimjarkas",
+      "full_name": "",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "63009780689",
+      "username": "stheffquintero",
+      "full_name": "Sthefanny Quintero",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "77334463979",
+      "username": "cdl.amb",
+      "full_name": "",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "65114147707",
+      "username": "eliecer_vizcaya.14",
+      "full_name": "Eliecer",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "47850228215",
+      "username": "s.moren0__",
+      "full_name": "santiago moreno",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "52402342945",
+      "username": "mykytynalex",
+      "full_name": "Alex Mykytyn",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "68379316242",
+      "username": "spamm_mpb",
+      "full_name": "spamcito",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "52737161533",
+      "username": "j.abreeu_",
+      "full_name": "",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "37542528069",
+      "username": "mya_gray88",
+      "full_name": "Mya Gray",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "60031025212",
+      "username": "2xxz_xx_",
+      "full_name": "🕷️",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "44484668184",
+      "username": "lilyanarein",
+      "full_name": "꩜",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "49933298119",
+      "username": "prv.lerrqwg",
+      "full_name": "lerrqwg",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "76219845375",
+      "username": "jeremias87355",
+      "full_name": "Jeremias",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "75810663007",
+      "username": "joseph.120648",
+      "full_name": "Joseph Richards",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "2058163730",
+      "username": "jeanjeremari",
+      "full_name": "Marisabel Bonilla",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "75575231824",
+      "username": "sophiam333",
+      "full_name": "Sophia mora",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "54796951507",
+      "username": "willi_.16",
+      "full_name": "William Pereira",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "57188593736",
+      "username": "wilmarymaria_pereira",
+      "full_name": "mary",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "54760831406",
+      "username": "genevieve.kirtland",
+      "full_name": "Genevieve",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "75154796238",
+      "username": "ananonymousshawarma",
+      "full_name": "Mo",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "74734724027",
+      "username": "eli_112717",
+      "full_name": "ｅｌｉ🪩",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "57253202933",
+      "username": "limited.salman",
+      "full_name": "Salman",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "10831138666",
+      "username": "certificate______",
+      "full_name": "🀄️",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "5275496023",
+      "username": "juandeivi22",
+      "full_name": "Juanda",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "17088969607",
+      "username": "luisita19197",
+      "full_name": "Lui Sita",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "70486796860",
+      "username": "antoniocanaguacan06",
+      "full_name": "Daniel Canaguacan",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "18122937258",
+      "username": "youssefmhed4431",
+      "full_name": "Youssef Youssef",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "3305868039",
+      "username": "solymar1966",
+      "full_name": "Marisol Nieto",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "8552193854",
+      "username": "ismarbelbonilla01",
+      "full_name": "Ismarbel Bonilla",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "29849665818",
+      "username": "slientiun",
+      "full_name": "⠀⠀",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "30624164743",
+      "username": "katelauranceez",
+      "full_name": "kate",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "61304281908",
+      "username": "isaa.666.6",
+      "full_name": "Isaaa",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "68318305517",
+      "username": "fabianrodriquez449",
+      "full_name": "Fabian Rodriquez",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "72163740149",
+      "username": "san_ti1283",
+      "full_name": "Santi",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "72187785241",
+      "username": "the1nonly_.santi",
+      "full_name": "𝓈𝒶𝓃𝓉𝒾𝒶𝑔ℴ ✞ 🧟‍♂️",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "3621032313",
+      "username": "vencreativaoficial",
+      "full_name": "VenCreativa",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "72073275686",
+      "username": "numasebas",
+      "full_name": "Numa Sebastian Rojas Salgado",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "70256949370",
+      "username": "a.palacios_agui",
+      "full_name": "Andres",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "53918584949",
+      "username": "joseangelbonillanoguera",
+      "full_name": "Luis Bonilla",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "71323998312",
+      "username": "dfigueroa6463",
+      "full_name": "Dayanara",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "71060558678",
+      "username": "zakhar_rrr20",
+      "full_name": "Zakhar_rrr20",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "51424123199",
+      "username": "calderon.navarro__jeickob",
+      "full_name": "Jeickob Calderon Navarro",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "62342523885",
+      "username": "anyelis_24ars",
+      "full_name": "anyelis _24ars",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "38073733326",
+      "username": "jazmin_vfigueroa",
+      "full_name": "Jaz🌷",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "33044344899",
+      "username": "lebasay07061963",
+      "full_name": "Ysabel Seijas DE Roble",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "50992021442",
+      "username": "albarran_225",
+      "full_name": "Alberto Albarran",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "7771009963",
+      "username": "luisrbonillav",
+      "full_name": "Luis Bonilla",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "51953326199",
+      "username": "karl_urtiagaa",
+      "full_name": "",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "6224074346",
+      "username": "isaiml1",
+      "full_name": "Dana",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "51987509298",
+      "username": "n_theslayer",
+      "full_name": "Nathan",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "69279154082",
+      "username": "brandt_yt.jk",
+      "full_name": "Brandon hermocilla",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "58735300292",
+      "username": "girardi_jesus",
+      "full_name": "Girardi Jesus Montero",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "61376841562",
+      "username": "naela0409",
+      "full_name": "Naela 🖤 <333 ⛓️🖇",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "1713241111",
+      "username": "mariagalaratti",
+      "full_name": "Maria Galaratti",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "62810031603",
+      "username": "gisse.llecruz",
+      "full_name": "Gisselle 🎀",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "64296716981",
+      "username": "s.santiagocastro",
+      "full_name": "Santiago🥱📿",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "44840218833",
+      "username": "gaby_bonilla24",
+      "full_name": "Gabriela Bonilla",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "56617949991",
+      "username": "youryamomskid",
+      "full_name": "Maddy",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "61369060745",
+      "username": "miguel._.asimo",
+      "full_name": "Miguel",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "61250266353",
+      "username": "suvarrruui",
+      "full_name": "Ifollowyouhehehhe",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "66333144574",
+      "username": "jay_wxsted_you",
+      "full_name": "",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "633795183",
+      "username": "ivan_wonka5",
+      "full_name": "Ivan Wonka",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "58402306409",
+      "username": "so.fiia11_10",
+      "full_name": "Sofiia Shevchyk",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "66749471362",
+      "username": "zsaaco",
+      "full_name": "Saaco",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "8736776365",
+      "username": "dubby_____",
+      "full_name": "Dubraska Ibarra",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "45751008659",
+      "username": "luuc1.ana",
+      "full_name": "𝐿𝓊𝒸𝒾𝒶𝓃𝒶❦",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "14087391388",
+      "username": "miguel_nietofd",
+      "full_name": "Miguel Nieto",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "65941232922",
+      "username": "jesus24_priv",
+      "full_name": "",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "7279893226",
+      "username": "diego_arturopacheco",
+      "full_name": "Diego Pacheco",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "56720115378",
+      "username": "ange_orrillo",
+      "full_name": "Angela Orrillo",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "5849222429",
+      "username": "fabricioyepez11",
+      "full_name": "Fabricio Yepez",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "40134641817",
+      "username": "maddielawriee",
+      "full_name": "Maddie Lawrie",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "48391322637",
+      "username": "julessss.f",
+      "full_name": "Jules",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "59644388967",
+      "username": "nayelii.danc3",
+      "full_name": "Nay ⭑",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "51397150646",
+      "username": "_antho0507",
+      "full_name": "Antho",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "30341081111",
+      "username": "tephy_paez",
+      "full_name": "Estephany Paez",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "28666800772",
+      "username": "camilag_07_",
+      "full_name": "Cami",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "49465830909",
+      "username": "vvito_vm",
+      "full_name": "Vito Moros",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "6783902607",
+      "username": "ppablonoob",
+      "full_name": "PPabloNoob",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "26417581009",
+      "username": "dahiime_",
+      "full_name": "Даша",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "7864800543",
+      "username": "_oleksyshyn_t_",
+      "full_name": "Таня Олексишин",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "52859846746",
+      "username": "prv.tanya_olek",
+      "full_name": "🌿🖤",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "5960963452",
+      "username": "lera_aaa17",
+      "full_name": "le_aaa_ra",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "59443016768",
+      "username": "ender_ortiz08",
+      "full_name": "Enderson Ortiz",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "49704266517",
+      "username": "allisonurra_",
+      "full_name": "Allison Urra",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "3519495413",
+      "username": "analucenacontreras",
+      "full_name": "Ana Gabriela Lucena Contreras 🦋",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "62489812499",
+      "username": "branditso",
+      "full_name": "Branditofx15",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "34271644926",
+      "username": "jdgrateroly",
+      "full_name": "Jd Gv",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "58299047699",
+      "username": "kheng_leek10",
+      "full_name": "Chochue",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "8548386814",
+      "username": "seb._.as08",
+      "full_name": "Sebastian Sanchez",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "46012797174",
+      "username": "alejandromendez_6",
+      "full_name": "Alejandro Mendez",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "54351893424",
+      "username": "elli4everforyou",
+      "full_name": "ＥＬＩ",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "54138011833",
+      "username": "rundownwill3",
+      "full_name": "William England",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "1283749201",
+      "username": "jose.oro.joj",
+      "full_name": "Jose Oropeza Julcarima",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "57251492443",
+      "username": "ashiira__",
+      "full_name": "Ley",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "51193963842",
+      "username": "jayfuzz2turntt",
+      "full_name": "jay2turnt",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "56382738996",
+      "username": "diego_nva17",
+      "full_name": "𝖉𝖎𝖊𝖌𝖔 𝖒𝖊𝖉𝖎𝖓𝖆",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "35393769097",
+      "username": "yoati07",
+      "full_name": "yoati",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "32574546246",
+      "username": "crisist_1",
+      "full_name": "0Ɛᄅ⇂⇂Ɔ",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "60046219907",
+      "username": "th3y.luv_ellie.143",
+      "full_name": "Avilia💌🧡❤️",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "57369275191",
+      "username": "undercover_jay08",
+      "full_name": "",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "57101225029",
+      "username": "th3y.luv_ellie143",
+      "full_name": "Allivia🤍🩷❤️",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "44013665601",
+      "username": "jahaziel.rivera",
+      "full_name": "Jazi",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "58633944730",
+      "username": "fw10k_.flakoo",
+      "full_name": "Jahhh",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "55351136113",
+      "username": "stefa324a",
+      "full_name": "XstefanoX",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "58507618078",
+      "username": "gis.selle4691",
+      "full_name": "",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "29340764576",
+      "username": "rp.giz1849",
+      "full_name": "",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "11625844633",
+      "username": "oscar4xs",
+      "full_name": "",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "50809329940",
+      "username": "miaurfavoritee",
+      "full_name": "limerence",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "28990199221",
+      "username": "ssofwz",
+      "full_name": "sof",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "6757693705",
+      "username": "henriquez_abimelec",
+      "full_name": "Enoc",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "47256912413",
+      "username": "cupa7_",
+      "full_name": "Yt Cupa",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "47571383417",
+      "username": "rg_clan_1",
+      "full_name": "RG Clan",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "10456048060",
+      "username": "elmerres",
+      "full_name": "Elmer Res",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    }
+  ]
+}
