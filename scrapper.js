@@ -6,19 +6,37 @@
         seen: new Set(),
         perfiles: {},        // stats consolidados por username (output final)
         xhrProfiles: {},     // stats crudos del backend GraphQL (fuente autoritativa)
-        currentTarget: null
+        currentTarget: null,
+        // === Enrichment activo (productor/consumidor) ===
+        enrichQueue: [],            // FIFO de usernames pendientes
+        enrichSeen: new Set(),      // dedupe: usernames ya encolados/procesados (lowercase)
+        enrichEnabled: false,       // toggle UI — default OFF (usuario decide ir activo)
+        enrichRunning: false,       // flag del worker (single-flight)
+        enrichStopped: false,       // kill switch por 429/checkpoint
+        enrichStats: { ok: 0, fail: 0 },
+        igAppId: '936619743392459'  // sniffeable de cualquier request, default conocido
     };
     const state = window.__igCapture;
     // Migración por si la versión vieja del script ya estaba corriendo en la pestaña
-    if (!state.xhrProfiles) state.xhrProfiles = {};
+    if (!state.xhrProfiles)  state.xhrProfiles = {};
+    if (!state.enrichQueue)  state.enrichQueue = [];
+    if (!state.enrichSeen)   state.enrichSeen = new Set();
+    if (!state.enrichStats)  state.enrichStats = { ok: 0, fail: 0 };
+    if (typeof state.enrichEnabled !== 'boolean') state.enrichEnabled = false;
+    if (typeof state.enrichRunning !== 'boolean') state.enrichRunning = false;
+    if (typeof state.enrichStopped !== 'boolean') state.enrichStopped = false;
+    if (!state.igAppId) state.igAppId = '936619743392459';
 
     // === PARSER DEL META TAG ===
     function parseProfileStats() {
         const result = {
+            ig_id: null,
             followers: null,
             following: null,
             posts: null,
             full_name: null,
+            is_verified: null,
+            is_private: null,
             source_meta: null,
             source_dom: null,
             source_xhr: null
@@ -31,11 +49,17 @@
         const xhrEntry = state.xhrProfiles[targetLower];
         if (xhrEntry) {
             result.source_xhr = {
-                followers: xhrEntry.followers ?? null,
-                following: xhrEntry.following ?? null,
-                posts:     xhrEntry.posts     ?? null,
+                ig_id:       xhrEntry.ig_id       ?? null,
+                followers:   xhrEntry.followers   ?? null,
+                following:   xhrEntry.following   ?? null,
+                posts:       xhrEntry.posts       ?? null,
+                is_verified: xhrEntry.is_verified ?? null,
+                is_private:  xhrEntry.is_private  ?? null,
             };
-            if (xhrEntry.full_name) result.full_name = xhrEntry.full_name;
+            if (xhrEntry.ig_id)                result.ig_id       = xhrEntry.ig_id;
+            if (xhrEntry.full_name)            result.full_name   = xhrEntry.full_name;
+            if (xhrEntry.is_verified !== null) result.is_verified = xhrEntry.is_verified;
+            if (xhrEntry.is_private  !== null) result.is_private  = xhrEntry.is_private;
         }
 
         // === MÉTODO 1: og:description (rápido pero puede estar cacheado/desfasado) ===
@@ -192,10 +216,19 @@
         const stats = parseProfileStats();
         if (!stats) return;
 
+        // Preservar case original del username si lo tenemos por XHR (ej: JdGrateroly vs jdgrateroly de la URL)
+        const xhrEntry = state.xhrProfiles[state.currentTarget.toLowerCase()];
+        const canonicalUsername = (xhrEntry && xhrEntry.username) || state.currentTarget;
+
         const prev = state.perfiles[state.currentTarget] || {};
+        // ig_id como PRIMER campo del objeto (identidad inmutable del perfil).
+        // Si esta pasada no lo trajo pero lo teníamos antes, lo preservamos.
+        const ig_id = stats.ig_id ?? prev.ig_id ?? null;
+        const { ig_id: _drop, ...statsRest } = stats;
         state.perfiles[state.currentTarget] = {
-            username: state.currentTarget,
-            ...stats,
+            ig_id,
+            username: canonicalUsername,
+            ...statsRest,
             captured_at: new Date().toISOString()
         };
 
@@ -227,30 +260,50 @@
             const following = node?.edge_follow?.count     ?? node.following_count ?? null;
             const posts     = node?.edge_owner_to_timeline_media?.count ?? node.media_count ?? null;
             const full_name = typeof node.full_name === 'string' ? node.full_name : null;
-            if (followers != null || following != null || posts != null || full_name != null) {
+            // is_verified / is_private vienen como booleanos en ambos shapes (web GraphQL y API v1)
+            const is_verified = typeof node.is_verified === 'boolean' ? node.is_verified : null;
+            const is_private  = typeof node.is_private  === 'boolean' ? node.is_private  : null;
+            // IG pk: inmutable, identifica al perfil para siempre.
+            // Web GraphQL → node.id (string numérico). API v1 → node.pk (number) o node.pk_id (string).
+            const rawId = node.pk ?? node.pk_id ?? node.id ?? null;
+            const ig_id = (rawId != null && /^\d+$/.test(String(rawId))) ? String(rawId) : null;
+            if (followers != null || following != null || posts != null || full_name != null
+                || is_verified != null || is_private != null || ig_id != null) {
                 const key = username.toLowerCase();
                 const prev = state.xhrProfiles[key] || {};
                 const merged = {
+                    ig_id:    ig_id    ?? prev.ig_id    ?? null,
                     username,
                     followers: followers ?? prev.followers ?? null,
                     following: following ?? prev.following ?? null,
                     posts:     posts     ?? prev.posts     ?? null,
                     full_name: full_name ?? prev.full_name ?? null,
+                    is_verified: is_verified ?? prev.is_verified ?? null,
+                    is_private:  is_private  ?? prev.is_private  ?? null,
                     captured_at: new Date().toISOString()
                 };
-                const changed = prev.followers !== merged.followers
-                             || prev.following !== merged.following
-                             || prev.posts     !== merged.posts
-                             || prev.full_name !== merged.full_name;
+                const changed = prev.followers   !== merged.followers
+                             || prev.following   !== merged.following
+                             || prev.posts       !== merged.posts
+                             || prev.full_name   !== merged.full_name
+                             || prev.is_verified !== merged.is_verified
+                             || prev.is_private  !== merged.is_private
+                             || prev.ig_id       !== merged.ig_id;
                 if (changed) {
                     state.xhrProfiles[key] = merged;
                     foundChange = true;
                     if (followers != null || following != null || posts != null) {
                         console.log(`[igCapture] xhr stats @${username}:`, {
                             followers: merged.followers, following: merged.following,
-                            posts: merged.posts, full_name: merged.full_name
+                            posts: merged.posts, full_name: merged.full_name,
+                            is_verified: merged.is_verified, is_private: merged.is_private
                         });
                     }
+                }
+                // Productor del enrichment: si el merged sigue sin counts, encolar.
+                // (maybeEnqueueEnrich dedupea contra enrichSeen y chequea xhrProfiles otra vez)
+                if (merged.followers == null && merged.following == null) {
+                    maybeEnqueueEnrich(username);
                 }
             }
         }
@@ -269,6 +322,95 @@
         // Si la data nueva afecta al perfil que estamos viendo, refrescamos el snapshot.
         if (changed && state.currentTarget && state.xhrProfiles[state.currentTarget.toLowerCase()]) {
             captureCurrentProfile();
+        }
+    }
+
+    // === ENRICHMENT WORKER (productor/consumidor) ===
+    // Productor: el walker, después de mergear cada user, llama maybeEnqueueEnrich()
+    // si el merged sigue sin counts. Consumidor: enrichWorker() pulla con jitter
+    // y dispara fetch al endpoint web_profile_info. La respuesta entra sola por
+    // el interceptor → walker → xhrProfiles. Así no bloquea la captura pasiva.
+
+    const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+    function maybeEnqueueEnrich(username) {
+        if (!username || typeof username !== 'string') return;
+        if (state.enrichStopped) return;
+        const key = username.toLowerCase();
+        if (state.enrichSeen.has(key)) return;
+        const existing = state.xhrProfiles[key];
+        // Si ya tenemos counts (visita o hover previo), no hace falta enriquecer
+        if (existing && (existing.followers != null || existing.following != null)) return;
+        state.enrichSeen.add(key);
+        state.enrichQueue.push(username);
+        // Dispara worker si está habilitado y no corriendo
+        if (state.enrichEnabled && !state.enrichRunning && !state.enrichStopped) {
+            startEnrichWorker();
+        }
+        updateCounter();
+    }
+
+    async function enrichOnce(username) {
+        const url = `/api/v1/users/web_profile_info/?username=${encodeURIComponent(username)}`;
+        const resp = await window.fetch(url, {
+            method: 'GET',
+            credentials: 'include',
+            headers: {
+                'x-ig-app-id': state.igAppId,
+                'x-requested-with': 'XMLHttpRequest',
+                'accept': '*/*'
+            }
+        });
+        // 429 (rate limit) o 401/403 (sesión/checkpoint) → freno duro
+        if (resp.status === 429 || resp.status === 401 || resp.status === 403) {
+            return { stop: true, reason: `HTTP ${resp.status}` };
+        }
+        // El body lo procesa el interceptor de fetch (porque web_profile_info matchea isProfileURL).
+        // Igual peeked para detectar checkpoints que vienen con 200 pero body de challenge.
+        try {
+            const txt = await resp.clone().text();
+            if (/checkpoint_required|challenge_required|"spam":\s*true/i.test(txt)) {
+                return { stop: true, reason: 'checkpoint/challenge en body' };
+            }
+        } catch (e) {}
+        return { stop: false };
+    }
+
+    async function startEnrichWorker() {
+        if (state.enrichRunning) return;
+        if (state.enrichStopped) return;
+        if (!state.enrichEnabled) return;
+        state.enrichRunning = true;
+        try {
+            while (state.enrichEnabled && !state.enrichStopped && state.enrichQueue.length > 0) {
+                const username = state.enrichQueue.shift();
+                const delay = 1500 + Math.floor(Math.random() * 2500); // 1.5–4s jitter
+                await sleep(delay);
+                if (!state.enrichEnabled || state.enrichStopped) {
+                    // Devolvemos a la cola por si se reanuda
+                    state.enrichQueue.unshift(username);
+                    break;
+                }
+                try {
+                    const r = await enrichOnce(username);
+                    if (r.stop) {
+                        state.enrichStopped = true;
+                        state.enrichEnabled = false;
+                        state.enrichQueue.unshift(username);
+                        console.error(`[igCapture] enrichment DETENIDO en @${username}: ${r.reason}. Esperá 30+ min antes de reintentar.`);
+                        try { alert(`IG Capture: enrichment detenido (${r.reason}). Sesión rate-limitada o requiere checkpoint. Esperá 30+ min.`); } catch (_) {}
+                        break;
+                    }
+                    state.enrichStats.ok++;
+                } catch (e) {
+                    state.enrichStats.fail++;
+                    console.warn(`[igCapture] enrich falló @${username}:`, e && e.message);
+                }
+                updateCounter();
+            }
+        } finally {
+            state.enrichRunning = false;
+            updateCounter();
         }
     }
 
@@ -316,9 +458,30 @@
             && (url.includes('/following') || url.includes('/followers'));
     }
 
+    // === SNIFFER de x-ig-app-id (lo guardamos para nuestras requests de enrichment) ===
+    function sniffAppId(headersLike) {
+        if (!headersLike) return;
+        try {
+            if (typeof headersLike.get === 'function') {
+                const v = headersLike.get('x-ig-app-id');
+                if (v) state.igAppId = v;
+            } else if (typeof headersLike === 'object') {
+                for (const k in headersLike) {
+                    if (k.toLowerCase() === 'x-ig-app-id' && headersLike[k]) {
+                        state.igAppId = String(headersLike[k]);
+                    }
+                }
+            }
+        } catch (e) {}
+    }
+
     // === INTERCEPTOR FETCH ===
     const origFetch = window.fetch;
     window.fetch = async function(...args) {
+        // Sniff app id de cualquier request real de IG antes de mandarla
+        if (args[0] instanceof Request) sniffAppId(args[0].headers);
+        else if (args[1] && args[1].headers) sniffAppId(args[1].headers);
+
         const response = await origFetch.apply(this, args);
         const url = args[0] instanceof Request ? args[0].url : args[0];
         const isFriendships = isFriendshipsURL(url);
@@ -336,10 +499,18 @@
     // === INTERCEPTOR XHR ===
     const origOpen = XMLHttpRequest.prototype.open;
     const origSend = XMLHttpRequest.prototype.send;
+    const origSetHeader = XMLHttpRequest.prototype.setRequestHeader;
 
     XMLHttpRequest.prototype.open = function(method, url, ...rest) {
         this.__url = url;
         return origOpen.call(this, method, url, ...rest);
+    };
+
+    XMLHttpRequest.prototype.setRequestHeader = function(name, value) {
+        if (typeof name === 'string' && name.toLowerCase() === 'x-ig-app-id' && value) {
+            state.igAppId = String(value);
+        }
+        return origSetHeader.call(this, name, value);
     };
 
     XMLHttpRequest.prototype.send = function(...args) {
@@ -417,6 +588,24 @@
         exportBtn.style.cssText = btnStyle('#0095f6');
         exportBtn.onclick = exportData;
 
+        const enrichBtn = document.createElement('button');
+        enrichBtn.id = 'ig-capture-enrich-btn';
+        enrichBtn.style.cssText = btnStyle('#262626');
+        enrichBtn.onclick = () => {
+            if (state.enrichStopped) {
+                if (!confirm('El enrichment fue detenido por rate-limit/checkpoint. ¿Reanudar igual? (recomendado: esperá 30+ min)')) return;
+                state.enrichStopped = false;
+            }
+            state.enrichEnabled = !state.enrichEnabled;
+            if (state.enrichEnabled) {
+                console.log(`[igCapture] enrichment ON — cola: ${state.enrichQueue.length}`);
+                startEnrichWorker();
+            } else {
+                console.log('[igCapture] enrichment OFF (pausado)');
+            }
+            updateCounter();
+        };
+
         const resetBtn = document.createElement('button');
         resetBtn.textContent = '🗑 Reset';
         resetBtn.style.cssText = btnStyle('#262626');
@@ -425,12 +614,19 @@
                 state.capturados = [];
                 state.seen.clear();
                 state.perfiles = {};
+                state.xhrProfiles = {};
+                state.enrichQueue = [];
+                state.enrichSeen = new Set();
+                state.enrichStats = { ok: 0, fail: 0 };
+                state.enrichStopped = false;
+                state.enrichEnabled = false;
                 updateCounter();
             }
         };
 
         container.appendChild(counter);
         container.appendChild(exportBtn);
+        container.appendChild(enrichBtn);
         container.appendChild(resetBtn);
         document.body.appendChild(container);
     }
@@ -448,30 +644,72 @@
         const target = state.currentTarget || '—';
         const stats = state.perfiles[target];
         const perfilesCount = Object.keys(state.perfiles).length;
+        const xhrCount = Object.keys(state.xhrProfiles).length;
 
         let html = `<b>Capturados:</b> ${state.capturados.length}<br>
-                    <b>Perfiles:</b> ${perfilesCount}<br>
+                    <b>Perfiles visitados:</b> ${perfilesCount}<br>
+                    <b>Perfiles XHR (incl. hover):</b> ${xhrCount}<br>
                     <span style="font-size:10px;opacity:0.7">target: ${target}</span>`;
 
+        // Estado del enrichment
+        const enrichStatus = state.enrichStopped ? '⛔ detenido (rate-limit)'
+                           : state.enrichEnabled ? (state.enrichRunning ? '🟢 corriendo' : '🟡 esperando cola')
+                           : '⚪ apagado';
+        html += `<br><span style="font-size:10px;opacity:0.8">
+                 enrich: ${enrichStatus}<br>
+                 cola: ${state.enrichQueue.length} · ok: ${state.enrichStats.ok} · fail: ${state.enrichStats.fail}
+                 </span>`;
+
         if (stats) {
+            const fname = stats.full_name ? ` — <i>${stats.full_name}</i>` : '';
+            const badges = [
+                stats.is_verified === true ? '✓ verificado' : null,
+                stats.is_private  === true ? '🔒 privado'  : null
+            ].filter(Boolean).join(' · ');
             html += `<br><span style="font-size:10px;opacity:0.8">
+                     @${stats.username}${fname}<br>
                      ${stats.followers} followers · ${stats.following} following · ${stats.posts} posts
+                     ${badges ? `<br>${badges}` : ''}
                      </span>`;
         }
 
         c.innerHTML = html;
+
+        // Sync texto del botón de enrich
+        const eb = document.getElementById('ig-capture-enrich-btn');
+        if (eb) {
+            if (state.enrichStopped)      eb.textContent = '⛔ Enrich (detenido)';
+            else if (state.enrichEnabled) eb.textContent = `⏸ Enrich ON (${state.enrichQueue.length})`;
+            else                          eb.textContent = `▶ Enrich OFF (${state.enrichQueue.length})`;
+        }
     }
 
     function exportData() {
-        if (state.capturados.length === 0 && Object.keys(state.perfiles).length === 0) {
+        const hasData = state.capturados.length > 0
+                     || Object.keys(state.perfiles).length > 0
+                     || Object.keys(state.xhrProfiles).length > 0;
+        if (!hasData) {
             alert('No hay datos capturados aún');
             return;
         }
 
+        // Backfill: si capturados[i].full_name está vacío pero tenemos data XHR, completar.
+        // Friendships responses a veces no traen full_name; el hover/visita sí lo trae.
+        const capturadosEnriched = state.capturados.map(u => {
+            if (u.full_name && u.full_name.trim()) return u;
+            const xhr = u.username && state.xhrProfiles[u.username.toLowerCase()];
+            if (xhr && xhr.full_name) {
+                return { ...u, full_name: xhr.full_name, full_name_source: 'xhr_backfill' };
+            }
+            return u;
+        });
+
         const payload = {
             exported_at: new Date().toISOString(),
-            perfiles: state.perfiles,
-            capturados: state.capturados
+            schema_version: 2,
+            perfiles: state.perfiles,            // perfiles que el usuario visitó (con resolución xhr/dom/meta + sources)
+            xhr_profiles: state.xhrProfiles,     // TODOS los perfiles vistos por XHR (incluye hovers, friendships, etc.)
+            capturados: capturadosEnriched       // followers/following extraídos de friendships, con full_name backfilleado
         };
 
         const blob = new Blob([JSON.stringify(payload, null, 2)],
@@ -494,5 +732,5 @@
         });
     }
 
-    console.log('[IG Capture v1.3] Listo. Captura friendships + stats de perfil (xhr/dom/meta).');
+    console.log('[IG Capture v1.7] Listo. Captura ig_id (pk inmutable) en xhrProfiles y perfiles.');
 })();
