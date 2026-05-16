@@ -1,0 +1,990 @@
+{
+  "exported_at": "2026-05-16T02:54:55.603Z",
+  "schema_version": 2,
+  "perfiles": {
+    "jdgrateroly": {
+      "username": "jdgrateroly",
+      "followers": 508,
+      "following": 579,
+      "posts": 7,
+      "full_name": "Jd Gv",
+      "is_verified": null,
+      "is_private": null,
+      "source_meta": {
+        "followers": 508,
+        "following": 625,
+        "posts": 7
+      },
+      "source_dom": {
+        "followers": 508,
+        "following": 579,
+        "posts": null,
+        "_methods": {
+          "followers": "text-anchor+title",
+          "following": "text-anchor+title",
+          "posts": null
+        }
+      },
+      "source_xhr": null,
+      "captured_at": "2026-05-16T02:54:30.910Z"
+    }
+  },
+  "xhr_profiles": {
+    "samanthagrace_33": {
+      "username": "samanthagrace_33",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Samantha Peterson",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:53:52.911Z"
+    },
+    "aria.raet": {
+      "username": "aria.raet",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "aria",
+      "is_verified": false,
+      "is_private": null,
+      "captured_at": "2026-05-16T02:53:52.911Z"
+    },
+    "maddie72098": {
+      "username": "maddie72098",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Maddie Taylor",
+      "is_verified": false,
+      "is_private": null,
+      "captured_at": "2026-05-16T02:53:52.911Z"
+    },
+    "joshsellscbus": {
+      "username": "joshsellscbus",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Josh Dufford",
+      "is_verified": false,
+      "is_private": null,
+      "captured_at": "2026-05-16T02:53:52.911Z"
+    },
+    "skylergarwood_": {
+      "username": "skylergarwood_",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "sky",
+      "is_verified": false,
+      "is_private": null,
+      "captured_at": "2026-05-16T02:53:52.911Z"
+    },
+    "lifttolles": {
+      "username": "lifttolles",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Tolles Career & Technical Center",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:53:52.911Z"
+    },
+    "paramountplus": {
+      "username": "paramountplus",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Paramount+",
+      "is_verified": true,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:53:52.911Z"
+    },
+    "ufc": {
+      "username": "ufc",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "UFC",
+      "is_verified": null,
+      "is_private": null,
+      "captured_at": "2026-05-16T02:53:52.911Z"
+    },
+    "xyo.torales": {
+      "username": "xyo.torales",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "xyo!!",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:53:52.911Z"
+    },
+    "ricky_ggb": {
+      "username": "ricky_ggb",
+      "followers": 189,
+      "following": 213,
+      "posts": 1,
+      "full_name": "Gabriel Bonilla",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:30.773Z"
+    },
+    "zakhar_rrr20": {
+      "username": "zakhar_rrr20",
+      "followers": 69,
+      "following": 193,
+      "posts": 0,
+      "full_name": "Zakhar_rrr20",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:33.494Z"
+    },
+    "an_anonymousshawarma": {
+      "username": "an_anonymousshawarma",
+      "followers": 110,
+      "following": 939,
+      "posts": 0,
+      "full_name": "AnAanonymousShawarma",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:37.304Z"
+    },
+    "calderon.navarro__jeickob": {
+      "username": "calderon.navarro__jeickob",
+      "followers": 219,
+      "following": 283,
+      "posts": 0,
+      "full_name": "Jeickob Calderon Navarro",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:39.870Z"
+    },
+    "enm_zx77": {
+      "username": "enm_zx77",
+      "followers": 62,
+      "following": 60,
+      "posts": 0,
+      "full_name": "Enm_zx77",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:41.836Z"
+    },
+    "axel_rmz_1": {
+      "username": "axel_rmz_1",
+      "followers": 87,
+      "following": 78,
+      "posts": 0,
+      "full_name": "Axel HR",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:45.329Z"
+    },
+    "ashlley.correia": {
+      "username": "ashlley.correia",
+      "followers": 773,
+      "following": 991,
+      "posts": 6,
+      "full_name": "Ashlley",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:48.613Z"
+    },
+    "dfigueroa6463": {
+      "username": "dfigueroa6463",
+      "followers": 135,
+      "following": 140,
+      "posts": 6,
+      "full_name": "Dayanara",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:51.046Z"
+    },
+    "a.palacios_agui": {
+      "username": "a.palacios_agui",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Andres",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:12.722Z"
+    },
+    "isaa.666.6": {
+      "username": "isaa.666.6",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Isaaa",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:12.722Z"
+    },
+    "spamm_mpb": {
+      "username": "spamm_mpb",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "spamcito",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:12.722Z"
+    },
+    "ender_ortiz08": {
+      "username": "ender_ortiz08",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Enderson Ortiz",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:12.722Z"
+    },
+    "miguel_nietofd": {
+      "username": "miguel_nietofd",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Miguel Nieto",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:16.305Z"
+    },
+    "spam_dayanara7": {
+      "username": "spam_dayanara7",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Dayanara",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:16.306Z"
+    },
+    "lera_aaa17": {
+      "username": "lera_aaa17",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "le_aaa_ra",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:16.306Z"
+    },
+    "seb._.as08": {
+      "username": "seb._.as08",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Sebastian Sanchez",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:16.306Z"
+    },
+    "prv.tanya_olek": {
+      "username": "prv.tanya_olek",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "🌿🖤",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:16.306Z"
+    },
+    "vazxch_": {
+      "username": "vazxch_",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "zׁׅ֬ɑׁׅ֮ᝯׁhׁׅ֮",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:16.306Z"
+    },
+    "miguel._.asimo": {
+      "username": "miguel._.asimo",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Miguel",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:16.306Z"
+    },
+    "ppablonoob": {
+      "username": "ppablonoob",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "PPabloNoob",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:16.306Z"
+    },
+    "fabianrodriquez449": {
+      "username": "fabianrodriquez449",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Fabian Rodriquez",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:16.306Z"
+    },
+    "savannah88788": {
+      "username": "savannah88788",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "savannahbih",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:16.306Z"
+    },
+    "j.abreeu_": {
+      "username": "j.abreeu_",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:16.306Z"
+    },
+    "aniiiii_privv": {
+      "username": "aniiiii_privv",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Ani 🧉",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:16.306Z"
+    },
+    "vvito_vm": {
+      "username": "vvito_vm",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Vito Moros",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "vaall_1602": {
+      "username": "vaall_1602",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "𝒜𝓇𝒾𝒶𝓃𝓃𝒶 🐆.",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "isaiml1": {
+      "username": "isaiml1",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Dana",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "elli4everforyou": {
+      "username": "elli4everforyou",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "ＥＬＩ",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "4lejandro905_": {
+      "username": "4lejandro905_",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Alejandro Gómez",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "moy.kitsu": {
+      "username": "moy.kitsu",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Moi",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "ariii__spamm.06": {
+      "username": "ariii__spamm.06",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "ari💓",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "naela0409": {
+      "username": "naela0409",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Naela 🖤 <333 ⛓️🖇",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "mx.privd": {
+      "username": "mx.privd",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "…",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "andreagalaratti": {
+      "username": "andreagalaratti",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "andrea galaratti",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "isaa.4_ww": {
+      "username": "isaa.4_ww",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "😟",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "girardi_jesus": {
+      "username": "girardi_jesus",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Girardi Jesus Montero",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:22.654Z"
+    },
+    "fabricioyepez11": {
+      "username": "fabricioyepez11",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Fabricio Yepez",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    },
+    "jesusda1307": {
+      "username": "jesusda1307",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Jesus Tresierra",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    },
+    "juandeivi22": {
+      "username": "juandeivi22",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Juanda",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    },
+    "_oleksyshyn_t_": {
+      "username": "_oleksyshyn_t_",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Таня Олексишин",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    },
+    "so.fiia11_10": {
+      "username": "so.fiia11_10",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Sofiia Shevchyk",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    },
+    "numasebas": {
+      "username": "numasebas",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Numa Sebastian Rojas Salgado",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    },
+    "s.moren0__": {
+      "username": "s.moren0__",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "santiago moreno",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    },
+    "glorian.09": {
+      "username": "glorian.09",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Gloria",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    },
+    "camilag_07_": {
+      "username": "camilag_07_",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Cami",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    },
+    "dubby_____": {
+      "username": "dubby_____",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Dubraska Ibarra",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    },
+    "jarrcamis": {
+      "username": "jarrcamis",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Constelación",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    },
+    "diego_arturopacheco": {
+      "username": "diego_arturopacheco",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Diego Pacheco",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T02:54:25.753Z"
+    }
+  },
+  "capturados": [
+    {
+      "id": "47765668234",
+      "username": "ricky_ggb",
+      "full_name": "Gabriel Bonilla",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "71060558678",
+      "username": "zakhar_rrr20",
+      "full_name": "Zakhar_rrr20",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "72994701494",
+      "username": "an_anonymousshawarma",
+      "full_name": "AnAanonymousShawarma",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "51424123199",
+      "username": "calderon.navarro__jeickob",
+      "full_name": "Jeickob Calderon Navarro",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "77307921906",
+      "username": "enm_zx77",
+      "full_name": "Enm_zx77",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "57737356063",
+      "username": "axel_rmz_1",
+      "full_name": "Axel HR",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "51307939895",
+      "username": "ashlley.correia",
+      "full_name": "Ashlley",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "71323998312",
+      "username": "dfigueroa6463",
+      "full_name": "Dayanara",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "70256949370",
+      "username": "a.palacios_agui",
+      "full_name": "Andres",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "61304281908",
+      "username": "isaa.666.6",
+      "full_name": "Isaaa",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "68379316242",
+      "username": "spamm_mpb",
+      "full_name": "spamcito",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "59443016768",
+      "username": "ender_ortiz08",
+      "full_name": "Enderson Ortiz",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "14087391388",
+      "username": "miguel_nietofd",
+      "full_name": "Miguel Nieto",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "77673054424",
+      "username": "spam_dayanara7",
+      "full_name": "Dayanara",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "5960963452",
+      "username": "lera_aaa17",
+      "full_name": "le_aaa_ra",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "8548386814",
+      "username": "seb._.as08",
+      "full_name": "Sebastian Sanchez",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "52859846746",
+      "username": "prv.tanya_olek",
+      "full_name": "🌿🖤",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "64981432505",
+      "username": "vazxch_",
+      "full_name": "zׁׅ֬ɑׁׅ֮ᝯׁhׁׅ֮",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "61369060745",
+      "username": "miguel._.asimo",
+      "full_name": "Miguel",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "6783902607",
+      "username": "ppablonoob",
+      "full_name": "PPabloNoob",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "68318305517",
+      "username": "fabianrodriquez449",
+      "full_name": "Fabian Rodriquez",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "45149849693",
+      "username": "savannah88788",
+      "full_name": "savannahbih",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "52737161533",
+      "username": "j.abreeu_",
+      "full_name": "",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "31140677962",
+      "username": "aniiiii_privv",
+      "full_name": "Ani 🧉",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "49465830909",
+      "username": "vvito_vm",
+      "full_name": "Vito Moros",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "51023025895",
+      "username": "vaall_1602",
+      "full_name": "𝒜𝓇𝒾𝒶𝓃𝓃𝒶 🐆.",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "6224074346",
+      "username": "isaiml1",
+      "full_name": "Dana",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "54351893424",
+      "username": "elli4everforyou",
+      "full_name": "ＥＬＩ",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "50098220288",
+      "username": "4lejandro905_",
+      "full_name": "Alejandro Gómez",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "12407255377",
+      "username": "moy.kitsu",
+      "full_name": "Moi",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "64002277333",
+      "username": "ariii__spamm.06",
+      "full_name": "ari💓",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "61376841562",
+      "username": "naela0409",
+      "full_name": "Naela 🖤 <333 ⛓️🖇",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "79633967649",
+      "username": "mx.privd",
+      "full_name": "…",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "26590249616",
+      "username": "andreagalaratti",
+      "full_name": "andrea galaratti",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "68021338715",
+      "username": "isaa.4_ww",
+      "full_name": "😟",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "58735300292",
+      "username": "girardi_jesus",
+      "full_name": "Girardi Jesus Montero",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "5849222429",
+      "username": "fabricioyepez11",
+      "full_name": "Fabricio Yepez",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "52511046261",
+      "username": "jesusda1307",
+      "full_name": "Jesus Tresierra",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "5275496023",
+      "username": "juandeivi22",
+      "full_name": "Juanda",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "7864800543",
+      "username": "_oleksyshyn_t_",
+      "full_name": "Таня Олексишин",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "58402306409",
+      "username": "so.fiia11_10",
+      "full_name": "Sofiia Shevchyk",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "72073275686",
+      "username": "numasebas",
+      "full_name": "Numa Sebastian Rojas Salgado",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "47850228215",
+      "username": "s.moren0__",
+      "full_name": "santiago moreno",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "68898683442",
+      "username": "glorian.09",
+      "full_name": "Gloria",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "28666800772",
+      "username": "camilag_07_",
+      "full_name": "Cami",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "8736776365",
+      "username": "dubby_____",
+      "full_name": "Dubraska Ibarra",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "69335255322",
+      "username": "jarrcamis",
+      "full_name": "Constelación",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    },
+    {
+      "id": "7279893226",
+      "username": "diego_arturopacheco",
+      "full_name": "Diego Pacheco",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "jdgrateroly"
+    }
+  ]
+}
