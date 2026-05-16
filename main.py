@@ -53,16 +53,19 @@ def follow_user_add(G, target, fileJson, color):
 
     add_edged_target(G, target, nodes)
 
-t0 = time.time()
-follow_user_add(G, 'gabriel', 'gabe.json', 'rojo')
-follow_user_add(G, 'juan', 'jdgrateroly.json', 'azul')
-follow_user_add(G, 'miguel', 'miguel.json', 'verde')
-t1 = time.time()
-print(f'Creacion de grafo: {t0-t1:}.s')
-print(f'Nodes: {G.number_of_nodes()} | Edged: {G.number_of_edges()}')
+# t0 = time.time()
+
+# follow_user_add(G, 'gabriel', 'gabe.json', 'rojo')
+# follow_user_add(G, 'juan', 'jdgrateroly.json', 'azul')
+follow_user_add(G, 'miguel', 'followers/igScraper/ig_capture_miguel._.asimo_1778795157107.json', 'verde')
+follow_user_add(G, 'gabriel', 'followers/igScraper/ig_capture_ricky_ggb_1778812368797.json', 'rojo')
+
+# t1 = time.time()
+# print(f'Creacion de grafo: {t0-t1:}.s')
+# print(f'Nodes: {G.number_of_nodes()} | Edged: {G.number_of_edges()}')
 
 
-net = Network(directed=True, height="1000px", width="100%",
+net = Network(directed=True, height="1400px", width="100%",
               bgcolor="#1a1a1a", font_color="white")
 net.from_nx(G)
 
@@ -91,7 +94,7 @@ net.set_options("""
 """)
 
 
-t2 = time.time()
+# t2 = time.time()
 net.write_html("graph.html", notebook=False, open_browser=True)
-t3 = time.time()
-print(f'write_html: {t3-t2:.2f}s')
+# t3 = time.time()
+# print(f'write_html: {t3-t2:.2f}s')
