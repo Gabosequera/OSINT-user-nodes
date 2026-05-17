@@ -2,8 +2,9 @@
     'use strict';
 
     window.__igCapture = window.__igCapture || {
-        capturados: [],
-        seen: new Set(),
+        usuarios: {},            // nodos únicos por ig_id (pk inmutable)
+        relaciones: [],          // aristas (from_username)->(to_username), dedupeadas por par
+        relacionesSeen: new Set(), // dedupe edges: clave "from->to"
         perfiles: {},        // stats consolidados por username (output final)
         xhrProfiles: {},     // stats crudos del backend GraphQL (fuente autoritativa)
         currentTarget: null,
@@ -19,6 +20,9 @@
     const state = window.__igCapture;
     // Migración por si la versión vieja del script ya estaba corriendo en la pestaña
     if (!state.xhrProfiles)  state.xhrProfiles = {};
+    if (!state.usuarios)     state.usuarios = {};
+    if (!state.relaciones)   state.relaciones = [];
+    if (!state.relacionesSeen) state.relacionesSeen = new Set();
     if (!state.enrichQueue)  state.enrichQueue = [];
     if (!state.enrichSeen)   state.enrichSeen = new Set();
     if (!state.enrichStats)  state.enrichStats = { ok: 0, fail: 0 };
@@ -421,30 +425,60 @@
     }
 
     // === PROCESAMIENTO DE FRIENDSHIPS ===
+    // Modelo: nodos únicos en state.usuarios (por ig_id), aristas en state.relaciones
+    // (dedupeadas por par from_username->to_username). Mapea 1:1 a Neo4j (User)-[:FOLLOWS]->(User).
     function processFriendshipsResponse(url, jsonText) {
         try {
             const data = JSON.parse(jsonText);
             const users = data.users || [];
-            let nuevos = 0;
+            const target = state.currentTarget;
+            // Determinar dirección de la arista según endpoint:
+            //   /followers → cada user del array SIGUE a target  → (user)-[:FOLLOWS]->(target)
+            //   /following → target SIGUE a cada user del array  → (target)-[:FOLLOWS]->(user)
+            const isFollowers = /\/followers/.test(url);
+            const isFollowing = /\/following/.test(url);
+            const now = new Date().toISOString();
+            let nuevosNodos = 0, nuevasAristas = 0;
 
             users.forEach(u => {
                 const uid = u.pk || u.id;
-                if (uid && !state.seen.has(uid)) {
-                    state.seen.add(uid);
-                    state.capturados.push({
-                        id: uid,
-                        username: u.username,
-                        full_name: u.full_name || '',
-                        is_private: u.is_private,
-                        is_verified: u.is_verified,
-                        captured_from: state.currentTarget || 'unknown'
-                    });
-                    nuevos++;
+                if (!uid) return;
+                const idStr = String(uid);
+
+                // 1) Upsert del NODO usuario
+                const prev = state.usuarios[idStr];
+                state.usuarios[idStr] = {
+                    ig_id: idStr,
+                    username: u.username,
+                    full_name: u.full_name || (prev && prev.full_name) || '',
+                    is_private:  typeof u.is_private  === 'boolean' ? u.is_private  : (prev ? prev.is_private  : null),
+                    is_verified: typeof u.is_verified === 'boolean' ? u.is_verified : (prev ? prev.is_verified : null),
+                    first_seen_at: prev ? prev.first_seen_at : now,
+                    last_seen_at:  now
+                };
+                if (!prev) nuevosNodos++;
+
+                // 2) Append de la ARISTA (si sabemos a quién estamos scrappeando)
+                if (target && (isFollowers || isFollowing)) {
+                    const from = isFollowers ? u.username : target;
+                    const to   = isFollowers ? target     : u.username;
+                    const key  = `${from}->${to}`;
+                    if (!state.relacionesSeen.has(key)) {
+                        state.relacionesSeen.add(key);
+                        state.relaciones.push({
+                            from_username: from,
+                            to_username:   to,
+                            type: 'FOLLOWS',
+                            source: isFollowers ? 'followers_endpoint' : 'following_endpoint',
+                            captured_at: now
+                        });
+                        nuevasAristas++;
+                    }
                 }
             });
 
-            if (nuevos > 0) {
-                console.log(`[IG Capture] +${nuevos} (total: ${state.capturados.length})`);
+            if (nuevosNodos > 0 || nuevasAristas > 0) {
+                console.log(`[IG Capture] +${nuevosNodos} nodos, +${nuevasAristas} aristas (total: ${Object.keys(state.usuarios).length} nodos / ${state.relaciones.length} aristas)`);
                 updateCounter();
             }
         } catch (e) {
@@ -611,8 +645,9 @@
         resetBtn.style.cssText = btnStyle('#262626');
         resetBtn.onclick = () => {
             if (confirm('¿Borrar todos los capturados?')) {
-                state.capturados = [];
-                state.seen.clear();
+                state.usuarios = {};
+                state.relaciones = [];
+                state.relacionesSeen = new Set();
                 state.perfiles = {};
                 state.xhrProfiles = {};
                 state.enrichQueue = [];
@@ -646,7 +681,10 @@
         const perfilesCount = Object.keys(state.perfiles).length;
         const xhrCount = Object.keys(state.xhrProfiles).length;
 
-        let html = `<b>Capturados:</b> ${state.capturados.length}<br>
+        const usuariosCount = Object.keys(state.usuarios).length;
+        const relacionesCount = state.relaciones.length;
+        let html = `<b>Usuarios (nodos):</b> ${usuariosCount}<br>
+                    <b>Relaciones (aristas):</b> ${relacionesCount}<br>
                     <b>Perfiles visitados:</b> ${perfilesCount}<br>
                     <b>Perfiles XHR (incl. hover):</b> ${xhrCount}<br>
                     <span style="font-size:10px;opacity:0.7">target: ${target}</span>`;
@@ -685,7 +723,7 @@
     }
 
     function exportData() {
-        const hasData = state.capturados.length > 0
+        const hasData = Object.keys(state.usuarios).length > 0
                      || Object.keys(state.perfiles).length > 0
                      || Object.keys(state.xhrProfiles).length > 0;
         if (!hasData) {
@@ -693,9 +731,8 @@
             return;
         }
 
-        // Backfill: si capturados[i].full_name está vacío pero tenemos data XHR, completar.
-        // Friendships responses a veces no traen full_name; el hover/visita sí lo trae.
-        const capturadosEnriched = state.capturados.map(u => {
+        // Backfill full_name desde xhrProfiles (a veces friendships no lo trae)
+        const usuariosArr = Object.values(state.usuarios).map(u => {
             if (u.full_name && u.full_name.trim()) return u;
             const xhr = u.username && state.xhrProfiles[u.username.toLowerCase()];
             if (xhr && xhr.full_name) {
@@ -706,10 +743,11 @@
 
         const payload = {
             exported_at: new Date().toISOString(),
-            schema_version: 2,
-            perfiles: state.perfiles,            // perfiles que el usuario visitó (con resolución xhr/dom/meta + sources)
-            xhr_profiles: state.xhrProfiles,     // TODOS los perfiles vistos por XHR (incluye hovers, friendships, etc.)
-            capturados: capturadosEnriched       // followers/following extraídos de friendships, con full_name backfilleado
+            schema_version: 3,
+            usuarios:    usuariosArr,            // NODOS únicos por ig_id, listos para MERGE en Neo4j
+            relaciones:  state.relaciones,       // ARISTAS (FOLLOWS) dedupeadas por par from->to
+            perfiles:    state.perfiles,         // perfiles que el usuario visitó (con resolución xhr/dom/meta + sources)
+            xhr_profiles: state.xhrProfiles      // TODOS los perfiles vistos por XHR (hovers, friendships, etc.)
         };
 
         const blob = new Blob([JSON.stringify(payload, null, 2)],
@@ -732,5 +770,5 @@
         });
     }
 
-    console.log('[IG Capture v1.7] Listo. Captura ig_id (pk inmutable) en xhrProfiles y perfiles.');
+    console.log('[IG Capture v1.8] Modelo grafo: usuarios (nodos) + relaciones (aristas FOLLOWS) para Neo4j.');
 })();
