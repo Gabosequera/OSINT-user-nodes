@@ -1,0 +1,307 @@
+{
+  "exported_at": "2026-05-16T23:39:54.476Z",
+  "schema_version": 2,
+  "perfiles": {
+    "ricky_ggb": {
+      "ig_id": null,
+      "username": "ricky_ggb",
+      "followers": 191,
+      "following": 217,
+      "full_name": null,
+      "is_verified": null,
+      "is_private": null,
+      "source_meta": null,
+      "source_dom": {
+        "followers": 191,
+        "following": 217,
+        "posts": null,
+        "_methods": {
+          "followers": "text-anchor+title",
+          "following": "text-anchor+title",
+          "posts": null
+        }
+      },
+      "source_xhr": null,
+      "captured_at": "2026-05-16T23:38:11.982Z"
+    }
+  },
+  "xhr_profiles": {
+    "itsn.t_yoss": {
+      "ig_id": "77474724976",
+      "username": "itsn.t_yoss",
+      "followers": 19,
+      "following": 23,
+      "posts": 3,
+      "full_name": "𝐘𝐨𝐬𝐬𝐳",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T23:38:20.517Z"
+    },
+    "deborasapienza_oficial": {
+      "ig_id": "65083964466",
+      "username": "deborasapienza_oficial",
+      "followers": 1927,
+      "following": 2527,
+      "posts": 9,
+      "full_name": "Debora Sapienza",
+      "is_verified": true,
+      "is_private": false,
+      "captured_at": "2026-05-16T23:38:23.759Z"
+    },
+    "hxadhxnter": {
+      "ig_id": "55927151278",
+      "username": "hxadhxnter",
+      "followers": 651,
+      "following": 1000,
+      "posts": 1,
+      "full_name": "𝙖𝙞𝙙𝙚𝙣 𝙧𝙖𝙠𝙤 𝙖𝙗𝙡𝙚𝙨",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T23:38:27.479Z"
+    },
+    "avin_hm23": {
+      "ig_id": "44017821922",
+      "username": "avin_hm23",
+      "followers": 408,
+      "following": 257,
+      "posts": 0,
+      "full_name": "",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T23:38:31.032Z"
+    },
+    "nevaeh.isaacs_": {
+      "ig_id": "40994534127",
+      "username": "nevaeh.isaacs_",
+      "followers": 6919,
+      "following": 876,
+      "posts": 29,
+      "full_name": "☠︎︎ 𝔏𝔶𝔫 ☠︎︎",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T23:38:34.677Z"
+    },
+    "brythany_24": {
+      "ig_id": "52169622257",
+      "username": "brythany_24",
+      "followers": 237,
+      "following": 344,
+      "posts": 3,
+      "full_name": "Brytt",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T23:38:36.465Z"
+    },
+    "abdallametwally_": {
+      "ig_id": "65280714963",
+      "username": "abdallametwally_",
+      "followers": 127,
+      "following": 87,
+      "posts": 0,
+      "full_name": "Abdalla",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T23:38:39.052Z"
+    },
+    "doa.htxky.777": {
+      "ig_id": "80192006480",
+      "username": "doa.htxky.777",
+      "followers": 606,
+      "following": 573,
+      "posts": 0,
+      "full_name": "Doa_20.txs",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T23:38:42.394Z"
+    },
+    "first_degree_jiujitsu": {
+      "ig_id": "41845397941",
+      "username": "first_degree_jiujitsu",
+      "followers": 105,
+      "following": 92,
+      "posts": 28,
+      "full_name": "First Degree Jiu-Jitsu & Functional Training",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T23:38:44.802Z"
+    },
+    "_luvv_sofia_": {
+      "ig_id": "49575061833",
+      "username": "_luvv_sofia_",
+      "followers": 482,
+      "following": 434,
+      "posts": 5,
+      "full_name": "Sofia",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T23:38:48.859Z"
+    },
+    "mads.clausenn": {
+      "ig_id": "69961744960",
+      "username": "mads.clausenn",
+      "followers": 970,
+      "following": 1044,
+      "posts": 11,
+      "full_name": "maddy clausen",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T23:38:52.560Z"
+    },
+    "albarran_225": {
+      "ig_id": "50992021442",
+      "username": "albarran_225",
+      "followers": 232,
+      "following": 289,
+      "posts": 4,
+      "full_name": "Alberto Albarran",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T23:38:56.667Z"
+    },
+    "calderon.navarro__jeickob": {
+      "ig_id": "51424123199",
+      "username": "calderon.navarro__jeickob",
+      "followers": 217,
+      "following": 283,
+      "posts": 0,
+      "full_name": "Jeickob Calderon Navarro",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T23:39:00.046Z"
+    },
+    "samanthagrace_33": {
+      "ig_id": "61060648365",
+      "username": "samanthagrace_33",
+      "followers": 864,
+      "following": 1540,
+      "posts": 9,
+      "full_name": "Samantha Peterson",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T23:39:04.108Z"
+    },
+    "nevaehxlyn_": {
+      "ig_id": "12126105051",
+      "username": "nevaehxlyn_",
+      "followers": 28171,
+      "following": 1612,
+      "posts": 56,
+      "full_name": "nevaeh isaacs",
+      "is_verified": false,
+      "is_private": false,
+      "captured_at": "2026-05-16T23:39:06.152Z"
+    },
+    "mariposa_1626": {
+      "ig_id": "57942009039",
+      "username": "mariposa_1626",
+      "followers": null,
+      "following": null,
+      "posts": null,
+      "full_name": "Florr",
+      "is_verified": null,
+      "is_private": null,
+      "captured_at": "2026-05-16T23:38:18.130Z"
+    },
+    "emily.mill333": {
+      "ig_id": "39906364834",
+      "username": "emily.mill333",
+      "followers": 370,
+      "following": 455,
+      "posts": 0,
+      "full_name": "Emily Miller",
+      "is_verified": false,
+      "is_private": true,
+      "captured_at": "2026-05-16T23:38:18.644Z"
+    }
+  },
+  "capturados": [
+    {
+      "id": "77474724976",
+      "username": "itsn.t_yoss",
+      "full_name": "𝐘𝐨𝐬𝐬𝐳",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "65083964466",
+      "username": "deborasapienza_oficial",
+      "full_name": "Debora Sapienza",
+      "is_private": false,
+      "is_verified": true,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "55927151278",
+      "username": "hxadhxnter",
+      "full_name": "𝙖𝙞𝙙𝙚𝙣 𝙧𝙖𝙠𝙤 𝙖𝙗𝙡𝙚𝙨",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "44017821922",
+      "username": "avin_hm23",
+      "full_name": "",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "40994534127",
+      "username": "nevaeh.isaacs_",
+      "full_name": "☠︎︎ 𝔏𝔶𝔫 ☠︎︎",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "52169622257",
+      "username": "brythany_24",
+      "full_name": "Brytt",
+      "is_private": true,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "65280714963",
+      "username": "abdallametwally_",
+      "full_name": "Abdalla",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "80192006480",
+      "username": "doa.htxky.777",
+      "full_name": "Doa_20.txs",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "41845397941",
+      "username": "first_degree_jiujitsu",
+      "full_name": "First Degree Jiu-Jitsu & Functional Training",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "49575061833",
+      "username": "_luvv_sofia_",
+      "full_name": "Sofia",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    },
+    {
+      "id": "69961744960",
+      "username": "mads.clausenn",
+      "full_name": "maddy clausen",
+      "is_private": false,
+      "is_verified": false,
+      "captured_from": "ricky_ggb"
+    }
+  ]
+}
